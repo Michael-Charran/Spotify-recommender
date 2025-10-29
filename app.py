@@ -27,11 +27,6 @@ sp = spotipy.Spotify(auth_manager=SpotifyOAuth(
     scope="playlist-read-private"
 ))
 
-FEATURE_COLS = [
-    "danceability", "energy", "key", "loudness", "mode",
-    "speechiness", "acousticness", "instrumentalness", "liveness",
-    "valence", "tempo"
-]
 
 FEATURE_COLS = [
     "danceability", "energy", "key", "loudness", "mode", 
